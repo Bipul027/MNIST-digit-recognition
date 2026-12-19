@@ -94,7 +94,7 @@ pip install -r requirements.txt
 
 ### 4. Prepare the dataset
 
-Download the MNIST dataset in IDX format and place the extracted files in the directory expected by `main.py`.
+The MNIST dataset has already been downloaded in the ```archive/``` directory.
 
 The model expects:
 - Training images
